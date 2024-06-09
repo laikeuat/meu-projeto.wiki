@@ -1,3 +1,3 @@
 <footer>
-  Algumas informações de copyright ou talvez alguma informação do autor de um <article>?
+  created by CAMILINHAGAMER13 XD
 </footer>
